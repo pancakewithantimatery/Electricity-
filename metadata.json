@@ -1,0 +1,6 @@
+{
+  "name": "Сечение ПУЭ",
+  "description": "Инженерный калькулятор расчёта сечения кабеля и провода по потере напряжения и таблицам ПУЭ (глава 1.3), со справочником и историей расчётов",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

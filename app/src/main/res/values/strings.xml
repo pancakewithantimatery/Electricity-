@@ -1,0 +1,220 @@
+<resources>
+    <string name="app_name">Сечение ПУЭ</string>
+
+    <!-- Navigation & Top Bar -->
+    <string name="nav_calculator">Расчёт</string>
+    <string name="nav_reference">ПУЭ 1.3</string>
+    <string name="nav_history">История</string>
+    <string name="action_reset">Сбросить параметры</string>
+    <string name="action_theme_switch">Сменить тему оформления</string>
+    <string name="theme_system">Авто</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+
+    <!-- Section Headers -->
+    <string name="section_main_parameters">Основные параметры</string>
+    <string name="section_network">Сеть и напряжение</string>
+    <string name="section_load">Параметры нагрузки</string>
+    <string name="section_line">Трасса и потери</string>
+    <string name="section_conductor">Проводник и прокладка</string>
+    <string name="section_advanced">Дополнительные условия прокладки</string>
+
+    <!-- Inputs IN-01..IN-14 -->
+    <string name="label_network_type">Тип сети (род тока)</string>
+    <string name="network_dc">DC (Пост.)</string>
+    <string name="network_ac_1p">AC 1ф</string>
+    <string name="network_ac_3p">AC 3ф</string>
+    <string name="label_voltage">Номинальное напряжение U, В</string>
+    <string name="label_load_mode">Способ задания нагрузки</string>
+    <string name="mode_power">По мощности (P)</string>
+    <string name="mode_current">По току (I)</string>
+    <string name="label_power">Активная мощность P</string>
+    <string name="unit_watt">Вт</string>
+    <string name="unit_kilowatt">кВт</string>
+    <string name="label_cos_phi">Коэффициент мощности cos φ</string>
+    <string name="hint_dc_cos_phi_locked">Для постоянного тока фиксировано 1,0</string>
+    <string name="label_current">Расчётный ток I, А</string>
+    <string name="label_length">Длина линии L (в одну сторону), м</string>
+    <string name="label_voltage_drop">Допустимое падение ΔU, %</string>
+    <string name="label_material">Материал жилы</string>
+    <string name="material_copper">Медь (Cu)</string>
+    <string name="material_aluminum">Алюминий (Al)</string>
+    <string name="label_laying_method">Способ прокладки</string>
+    <string name="laying_open">Открытый (в воздухе)</string>
+    <string name="laying_hidden">Скрытый (труба / гофра / штроба)</string>
+    <string name="laying_ground">В земле (траншея)</string>
+
+    <!-- Advanced Inputs IN-10..IN-14 -->
+    <string name="label_ambient_temp">Температура среды Tокр, °C</string>
+    <string name="label_cable_count">Кабелей в пучке / трубе (Nкаб), шт.</string>
+    <string name="label_insulation">Тип изоляции проводника</string>
+    <string name="insulation_paper_60">Бумажная (60 °C)</string>
+    <string name="insulation_pvc_70">ПВХ / Резина (70 °C)</string>
+    <string name="insulation_xlpe_90">Сшитый полиэтилен — СПЭ (90 °C)</string>
+    <string name="label_temp_corr_mode">Температурная коррекция ρ</string>
+    <string name="temp_mode_cold">20 °C</string>
+    <string name="temp_mode_conservative">Консерв.</string>
+    <string name="temp_mode_refined">Уточнён.</string>
+    <string name="temp_mode_desc_cold">Холодная жила (20 °C): ρT = ρ20</string>
+    <string name="temp_mode_desc_conservative">Консервативный: по макс. температуре изоляции</string>
+    <string name="temp_mode_desc_refined">Уточнённый: по фактической рабочей температуре жилы</string>
+    <string name="label_frequency">Частота сети f, Гц</string>
+    <string name="badge_modified">Изменено</string>
+
+    <!-- Validation Messages (ERR-01, ERR-02) -->
+    <string name="error_required">Обязательное поле</string>
+    <string name="error_must_be_positive">Значение должно быть строго больше 0</string>
+    <string name="error_cos_phi_range">Диапазон: строго больше 0 и не более 1,0</string>
+    <string name="error_voltage_drop_range">Диапазон: от 0 до 100% (не включая границы)</string>
+    <string name="error_cable_count_min">Целое число не менее 1</string>
+    <string name="error_invalid_number">Введите корректное число</string>
+    <string name="err02_overheat_title">Перегрев среды (ERR-02)</string>
+    <string name="err02_overheat_message">Температура окружающей среды превышает предельно допустимую температуру нагрева выбранной изоляции.</string>
+
+    <!-- Result Card (FR-CALC-03, FR-CALC-04) -->
+    <string name="result_title_recommended">Рекомендуемое сечение</string>
+    <string name="result_unit_mm2">мм²</string>
+    <string name="result_criterion_heating">По нагреву (ПУЭ)</string>
+    <string name="result_criterion_voltage_drop">По потере ΔU</string>
+    <string name="result_criterion_manual">Повышено вручную</string>
+    <string name="result_reset_override">Вернуть автоподбор</string>
+    <string name="result_calc_current">Расчётный ток I</string>
+    <string name="result_allowable_current">Допустимый ток Iдоп.факт</string>
+    <string name="result_actual_drop">Фактические потери ΔU</string>
+    <string name="result_drop_ok">В пределах нормы</string>
+    <string name="result_drop_exceeded">Превышает норму</string>
+    <string name="result_breaker">Защитный автомат Iн</string>
+    <string name="result_breaker_nonstandard">Нестандартная защита</string>
+    <string name="result_breaker_step_up_title">Согласование автомата и кабеля</string>
+    <string name="result_breaker_step_up_msg">Ближайший стандартный автомат %1$d А превышает допустимый ток кабеля (%2$s А). Для защиты линии увеличьте сечение на шаг вверх.</string>
+    <string name="result_breaker_over_400_msg">Расчётный ток превышает максимальный стандартный номинал автомата (400 А). Требуется нестандартный аппарат защиты.</string>
+    <string name="result_action_step_up">Увеличить до %1$s мм²</string>
+    <string name="result_awaiting_title">Введите параметры линии</string>
+    <string name="result_awaiting_subtitle">Укажите нагрузку и длину трассы для расчёта по ПУЭ (Гл. 1.3) и ГОСТ Р 50571.5.52</string>
+    <string name="result_validation_title">Проверьте введённые данные</string>
+    <string name="result_validation_subtitle">Исправьте выделенные ошибки в параметрах для выполнения расчёта</string>
+    <string name="warn01_exceeds_max_title">Превышен предел кабеля (WARN-01)</string>
+    <string name="warn01_exceeds_max_message">Расчётные параметры превышают возможности одиночного кабеля (макс. 240 мм²). Рекомендуется прокладка нескольких параллельных линий или изменение параметров сети.</string>
+    <string name="warn02_inductive_title">Индуктивный предел линии (WARN-02)</string>
+    <string name="warn02_inductive_message">Целевое падение напряжения недостижимо для одиночного кабеля из-за индуктивного сопротивления линии (X0·L·sin φ). Рекомендуется компенсация cos φ, сокращение длины трассы или прокладка параллельных линий.</string>
+    <string name="warn03_bundle_title">Большой пучок кабелей (WARN-03)</string>
+    <string name="warn03_bundle_message">Количество кабелей Nкаб &gt; 12: коэффициент Kn зафиксирован на минимальном табличном значении для 12 кабелей. Рекомендуется разделить пучок.</string>
+    <string name="warn04_mech_strength_title">Механическая прочность (WARN-04)</string>
+    <string name="warn04_mech_strength_message_cu">Для скрытой и стационарной электропроводки минимальное сечение медных жил по условиям механической прочности согласно ПУЭ составляет 1,5 мм².</string>
+    <string name="warn04_mech_strength_message_al">Для скрытой и стационарной электропроводки минимальное сечение алюминиевых жил по условиям механической прочности согласно ПУЭ составляет 16 мм².</string>
+    <string name="action_save_history">Сохранить в историю</string>
+
+    <!-- Save Dialog -->
+    <string name="dialog_save_title">Сохранить расчёт</string>
+    <string name="dialog_save_label_hint">Название линии (необязательно)</string>
+    <string name="dialog_save_placeholder">Например: Варочная панель, Ввод в гараж</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="snackbar_saved">Расчёт сохранён в историю</string>
+    <string name="snackbar_loaded">Параметры загружены из истории</string>
+    <string name="snackbar_deleted">Запись удалена</string>
+
+    <!-- PUE Reference Screen -->
+    <string name="pue_title">Справочник ПУЭ (Глава 1.3)</string>
+    <string name="pue_tab_currents">Токи (1.3.4–8)</string>
+    <string name="pue_tab_kt">Темп. Kt</string>
+    <string name="pue_tab_kn">Пучки Kn</string>
+    <string name="pue_subtitle_currents">Длительно допустимые токи (А) при +25 °C (воздух/труба) и +15 °C (земля), изоляция 70 °C</string>
+    <string name="pue_subtitle_kt">Температурные поправочные коэффициенты Kt (ПУЭ Табл. 1.3.3)</string>
+    <string name="pue_subtitle_kn">Поправочные коэффициенты на совместную прокладку в пучке Kn (ПУЭ Табл. 1.3.26)</string>
+    <string name="pue_cores_2">2 жилы (DC / 1ф)</string>
+    <string name="pue_cores_3">3 жилы (AC 3ф)</string>
+    <string name="pue_col_section">Сеч., мм²</string>
+    <string name="pue_col_open">Воздух, А</string>
+    <string name="pue_col_hidden">Труба, А</string>
+    <string name="pue_col_ground">Земля, А</string>
+    <string name="pue_note_constants">При 20 °C: Cu ρ20 = 0,0175 Ом·мм²/м (α = 0,00393), Al ρ20 = 0,028 Ом·мм²/м (α = 0,00403). Для AC при S ≥ 35 мм²: X0(50 Гц) = 0,08 мОм/м.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">История расчётов</string>
+    <string name="history_search_hint">Поиск по названию, материалу, сечению…</string>
+    <string name="history_empty_title">Журнал расчётов пуст</string>
+    <string name="history_empty_subtitle">Сохраняйте результаты расчётов линий, чтобы быстро сравнивать варианты и возвращаться к ним на объекте</string>
+    <string name="history_clear_all">Очистить всё</string>
+    <string name="history_clear_confirm_title">Очистить всю историю?</string>
+    <string name="history_clear_confirm_body">Все сохранённые расчёты линий будут безвозвратно удалены с устройства.</string>
+    <string name="action_delete">Удалить</string>
+    <string name="cd_cable_diagram">Схема поперечного сечения кабеля</string>
+    <string name="cd_empty_history">Инженерная иллюстрация пустого журнала</string>
+
+    <!-- Contextual Help Dialogs (FR-CALC-01: IN-01..IN-14) -->
+    <string name="action_got_it">Понятно</string>
+    <string name="cd_parameter_help">Справка по параметру %1$s</string>
+    <string name="help_rule_header">Ограничения и формула (ТЗ)</string>
+
+    <string name="help_in01_title">Тип сети (род тока)</string>
+    <string name="help_in01_desc">Определяет формулу расчёта тока, число нагруженных жил в таблице ПУЭ и коэффициент фазности при расчёте падения напряжения.</string>
+    <string name="help_in01_rule">DC (пост. ток): 2 жилы, cos φ = 1,0, без индуктивности. AC 1ф: 2 жилы, фазный множитель 2. AC 3ф: 3 жилы, фазный множитель √3.</string>
+
+    <string name="help_in02_title">Номинальное напряжение сети U</string>
+    <string name="help_in02_desc">Рабочее напряжение линии (фазное для 1ф и DC, линейное между фазами для 3ф), от которого зависят расчётный ток и допустимое падение в вольтах.</string>
+    <string name="help_in02_rule">Строго больше 0 В. По умолчанию: 24 В (DC), 220 В (AC 1ф), 380 В (AC 3ф).</string>
+
+    <string name="help_in03_title">Способ задания нагрузки</string>
+    <string name="help_in03_desc">Позволяет задать нагрузку через активную мощность P (с автоматическим расчётом тока) либо ввести известный расчётный ток I напрямую.</string>
+    <string name="help_in03_rule">Переключает активные поля ввода между IN-04a (мощность) и IN-05 (ток). По умолчанию — «По мощности».</string>
+
+    <string name="help_in04a_title">Активная мощность нагрузки P</string>
+    <string name="help_in04a_desc">Суммарная потребляемая активная мощность подключаемого оборудования с выбором единиц измерения: ватты (Вт) или киловатты (кВт).</string>
+    <string name="help_in04a_rule">Строго больше 0. При расчёте переводится в ватты: I = P / (U·cos φ) для 1ф и I = P / (√3·U·cos φ) для 3ф.</string>
+
+    <string name="help_in04b_title">Коэффициент мощности cos φ</string>
+    <string name="help_in04b_desc">Отношение активной мощности к полной. Для нагревателей и ламп накаливания близок к 1,0; для электродвигателей и станков обычно 0,75–0,90.</string>
+    <string name="help_in04b_rule">Диапазон: 0 &lt; cos φ ≤ 1,0 (по умолчанию 0,95 для AC). Для DC заблокирован на 1,0. Учитывается также через sin φ в индуктивных потерях.</string>
+
+    <string name="help_in05_title">Расчётный ток нагрузки I</string>
+    <string name="help_in05_desc">Номинальный или расчётный рабочий ток в жиле кабеля, указанный в паспорте оборудования или измеренный токовыми клещами.</string>
+    <string name="help_in05_rule">Строго больше 0 А. Используется напрямую в критериях нагрева (ПУЭ) и потери напряжения без пересчёта из мощности.</string>
+
+    <string name="help_in06_title">Длина линии L (в одну сторону)</string>
+    <string name="help_in06_desc">Фактическая длина кабельной трассы от щита (источника питания) до потребителя по прямой траектории прокладки.</string>
+    <string name="help_in06_rule">Строго больше 0 м. Обратный провод для DC и AC 1ф учитывается формулой автоматически (множитель 2) — удваивать длину вручную не нужно.</string>
+
+    <string name="help_in07_title">Допустимая потеря напряжения ΔU</string>
+    <string name="help_in07_desc">Максимально допустимое снижение напряжения в конце линии в процентах от номинального U согласно требованиям ПУЭ и ГОСТ.</string>
+    <string name="help_in07_rule">Диапазон: 0 &lt; ΔU &lt; 100%. Стандартные нормы: 3% — для освещения, 5% — для силовых и розеточных линий (по умолчанию 5%).</string>
+
+    <string name="help_in08_title">Материал токопроводящей жилы</string>
+    <string name="help_in08_desc">Выбор металла жилы определяет удельное сопротивление, температурный коэффициент α и таблицу допустимых токов ПУЭ.</string>
+    <string name="help_in08_rule">Медь (Cu): ρ20 = 0,0175 Ом·мм²/м, мин. скрытое 1,5 мм². Алюминий (Al): ρ20 = 0,028 Ом·мм²/м, ряд от 2,5 мм², мин. стационарное 16 мм².</string>
+
+    <string name="help_in09_title">Способ прокладки линии</string>
+    <string name="help_in09_desc">Условия охлаждения кабеля: открыто в воздухе, скрыто (в трубе, гофре, коробе, штробе) или в земле (в траншее).</string>
+    <string name="help_in09_rule">Определяет столбец таблицы ПУЭ и базовую температуру среды: +25 °C для воздуха/трубы и +15 °C для земли.</string>
+
+    <string name="help_in10_title">Температура окружающей среды Tокр</string>
+    <string name="help_in10_desc">Расчётная температура воздуха или грунта в месте прокладки кабеля. При повышении температуры допустимый ток кабеля снижается через Kt.</string>
+    <string name="help_in10_rule">Шаг 5 °C (от −5 до +70 °C) по ПУЭ табл. 1.3.3. Если Tокр ≥ Tжилы.макс изоляции, расчёт блокируется ошибкой перегрева ERR-02.</string>
+
+    <string name="help_in11_title">Количество кабелей в пучке (Nкаб)</string>
+    <string name="help_in11_desc">Число нагруженных кабелей, проложенных вплотную друг к другу в одной трубе, лотке, пучке или траншее.</string>
+    <string name="help_in11_rule">Целое число ≥ 1 (по умолчанию 1). Применяется снижающий коэффициент Kn по ПУЭ табл. 1.3.26. При Nкаб &gt; 12 выводится предупреждение WARN-03.</string>
+
+    <string name="help_in12_title">Тип изоляции проводника</string>
+    <string name="help_in12_desc">Определяет предельно допустимую длительную температуру нагрева токопроводящей жилы Tжилы.макс.</string>
+    <string name="help_in12_rule">Бумажная: 60 °C; ПВХ / резина (по умолчанию): 70 °C; сшитый полиэтилен (СПЭ): 90 °C. Влияет на Kt и расчёт ρT.</string>
+
+    <string name="help_in13_title">Режим температурной коррекции ρ</string>
+    <string name="help_in13_desc">Задаёт температуру жилы, при которой вычисляется активное сопротивление кабеля ρT для расчёта потерь напряжения ΔU.</string>
+    <string name="help_in13_rule">20 °C — холодная жила; Консервативный (по умолч.) — по Tжилы.макс изоляции; Уточнённый — по фактической загрузке (I / Iдоп.ф)².</string>
+
+    <string name="help_in14_title">Частота сети переменного тока f</string>
+    <string name="help_in14_desc">Частота переменного тока для масштабирования погонного индуктивного сопротивления крупных кабелей X0 = X0(50)·(f/50).</string>
+    <string name="help_in14_rule">Строго больше 0 Гц (по умолчанию 50 Гц). Учитывается для сетей AC при сечении S ≥ 35 мм² (X0 = 0,08 мОм/м при 50 Гц). Скрыто для DC.</string>
+
+    <!-- Voltage Drop vs Length Chart -->
+    <string name="chart_title_du_vs_length">Зависимость ΔU от длины L</string>
+    <string name="chart_hint_scrub">Проведите по графику, чтобы проверить ΔU на любой длине</string>
+    <string name="chart_legend_current">Расчётная L</string>
+    <string name="chart_legend_max_length">Предел Lмакс</string>
+    <string name="chart_legend_margin">Запас по длине</string>
+    <string name="chart_limit_label">Лимит %1$s%%</string>
+    <string name="chart_status_within">В норме</string>
+    <string name="chart_status_exceeded">Выше нормы</string>
+    <string name="cd_voltage_drop_chart">График зависимости падения напряжения от длины кабеля для выбранного сечения</string>
+</resources>
